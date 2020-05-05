@@ -28,7 +28,7 @@ There are three modes you can choose for video quality:
 
 * **LOW**: upload bandwidth needed 64 Kbit/s.
 
-* **NORMAL**: upload bandwidth needed: 96 Kbit/s.
+* **MEDIUM**: upload bandwidth needed: 96 Kbit/s.
 
 * **HIGH**: upload bandwidth needed 128 Kbit/s.
 
