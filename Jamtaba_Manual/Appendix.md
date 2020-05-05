@@ -20,11 +20,20 @@ This values apply to each channel, so if you use two channels in Jamtaba, your b
 
 Just open the corresponding **Jamtaba.json** or **Jamtaba64.json** file in a text editor and save. This files are located under **_[user]/AppData/Roaming/JamTaba 2_ (windows)** or **_/Users/[user]/Library/Application Support/JamTaba 2/AUPlugin_ (mac)**.
 
-NOTES:
+NOTE: the VST/AU plugin has a separate folder where there is another **Jamtaba.json** and **Jamtaba64.json** file that has independent settings, so be careful which one you're editing (standalone or VST/AU Plugin).
+***
 
-1. The VST/AU plugin has a separate folder where there is another **Jamtaba.json** and **Jamtaba64.json** file that has independent settings, so be careful which one you're editing (standalone or VST/AU Plugin).
+* _**Changing .h264 video quality:**_
 
-2. Video quality is fixed to 64 Kbps.
+There are three modes you can choose for video quality:
+
+* **LOW**: upload bandwidth needed 64 Kbit/s.
+
+* **NORMAL**: upload bandwidth needed: 96 Kbit/s.
+
+* **HIGH**: upload bandwidth needed 128 Kbit/s.
+
+NOTE: versions 2.13 and earlier have video quality fixed to 64 Kbps.
 
 ***
 * _**CPU Optimization:**_
