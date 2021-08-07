@@ -26,4 +26,4 @@ Here you will find detailed information about all the powerful features you can 
 * [[Jamtaba VST and AU Plugin|Jamtaba-VST-and-AU-Plugin-(Windows-and-Mac-only)]].
 * [[Appendix|Appendix]].
 
-This manual explains all features up to version 2.1.14 .
+This manual explains all features up to version 2.1.15 .
