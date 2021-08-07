@@ -26,8 +26,10 @@ Detailed instructions on how to build a **static compiled Qt** to compile the Vs
 	SET QMAKESPEC=win32-msvc2013
 	SET _ROOT=
 
-**6** - Open the windows prompt (cmd) and navigate to your Qt folder. The command to navigate is cd C:/QtMyQt
+**6** - Open the windows prompt (cmd) and navigate to your Qt folder. The command to navigate is cd C:/QtMyQt .
+
 **7** - Run the script file created in the step 5 to setup MSVC. In the command prompt type qt5vars.cmd and press ENTER. After some seconds you will see 2 lines in the prompt, and the prompt will be waiting for new commands. IMPORTANT: This script is setuping MSVC to compile in 64 bits.
+
 **8** - Now, copy and paste these scripts line in your prompt and press ENTER to execute (this script will configure Qt just with the modules used in JamTaba):
 
 	configure -opengl desktop -debug-and-release -opensource -confirm-license -static -no-sql-psql -no-sql-mysql -no-sql-odbc -no-sql-tds -no-sql-oci -no-sql-db2 -no-sql-sqlite -no-sql-sqlite2 -no-sql-ibase -no-audio-backend -no-cups -no-nis -no-dbus -nomake examples -nomake tests
@@ -35,9 +37,13 @@ Detailed instructions on how to build a **static compiled Qt** to compile the Vs
 * After some seconds you will see **2 messages**:
 `Qt is now configured for building. Just run nmake.
 To reconfigure, run nmake confclean and configure.
+
 **9** - Just follow the message, type the command nmake in your prompt and press ENTER. Drink a coffee, the compilation lasted 90 minutes here.
+
 **10** - go to qtbase dir and repeat step **8**`.
+
 **11** - After 90 min the job is done, check your Qt folder, inside the qtbase folder you have all Qt static libs compiled.
+
 **12** - go to qtopensource dir and type:
 
 ..\qtbase\bin\qmake
