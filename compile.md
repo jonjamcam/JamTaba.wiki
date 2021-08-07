@@ -36,12 +36,18 @@ Detailed instructions on how to build a **static compiled Qt** to compile the Vs
 `Qt is now configured for building. Just run nmake.
 To reconfigure, run nmake confclean and configure.
 **9** - Just follow the message, type the command nmake in your prompt and press ENTER. Drink a coffee, the compilation lasted 90 minutes here.
-**10** - go to qtbase dir and repeat step **8**`
-**10** - After 90 min the job is done, check your Qt folder, inside the qtbase folder you have all Qt static libs compiled.
-**11** - go to qtopensource dir and type:
+**10** - go to qtbase dir and repeat step **8**`.
+**11** - After 90 min the job is done, check your Qt folder, inside the qtbase folder you have all Qt static libs compiled.
+**12** - go to qtopensource dir and type:
+
 ..\qtbase\bin\qmake
+
 run nmake and wait...
-**12** - go to qtwebsockets dir and type:
+
+**13** - go to qtwebsockets dir and type:
+
 ..\qtbase\bin\qmake
+
 run nmake and wait...
-**13** - Now configure QT to compile with the static version creating a new kit pointing qmake.exe to qtbase/bin dir
+
+**14** - Now configure QT to compile with the static version creating a new kit pointing qmake.exe to qtbase/bin dir
