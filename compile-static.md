@@ -12,9 +12,9 @@ Detailed instructions on how to build a **static compiled Qt** to compile the Vs
 
 **2** - Extract the dowloaded files in your preferred Qt folder, for example C:/MyQt. All files will be extracted inside 5 subfolders.
 
-**3** - Rename the extracted subfolders removing the suffix -opensource-src-5.5.1. The renamed folders will be qtbase, qtmultimedia, qtwebsockets and qttools. It's not necessary rename the folder qt-everywhere-opensource-src-5.5.1 (see the next step).
+**3** - Rename the extracted subfolders removing the suffix -opensource-src-5.6.3. The renamed folders will be qtbase, qtmultimedia, qtwebsockets and qttools. It's not necessary rename the folder qt5-opensource-src-5.6.0 (see the next step).
 
-**4** - Move all files inside the folder qt-everywhere-opensource-src-5.5.1 the your Qt folder and delete the folder qt-everywhere-opensource-src-5.5.1. The final folders/files layout will be:
+**4** - Move all files inside the folder qt5-opensource-src-5.6.0 the your Qt folder and delete the folder qt5-opensource-src-5.6.0. The final folders/files layout will be:
 
 ![root_dir_qt_static](https://user-images.githubusercontent.com/1012741/30293084-b94d9818-970e-11e7-8103-51c0179d16d6.png)
 
